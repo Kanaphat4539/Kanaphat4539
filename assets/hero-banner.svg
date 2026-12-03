@@ -1,0 +1,162 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Kanaphat Rungrapeepornpong — Full-Stack Developer, Industrial SCADA &amp; AIoT">
+  <defs>
+    <!-- Deep Obsidian Background Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="50%" stop-color="#111520"/>
+      <stop offset="100%" stop-color="#0A0C12"/>
+    </linearGradient>
+
+    <!-- Amber Gold Accent Gradient -->
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF9900"/>
+      <stop offset="50%" stop-color="#FFC933"/>
+      <stop offset="100%" stop-color="#FFB800"/>
+    </linearGradient>
+
+    <!-- Subtle Ambient Glow -->
+    <radialGradient id="amberGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#FFB800" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#FFB800" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#FFB800" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="coolGlow" cx="85%" cy="20%" r="40%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Engineering Blueprint Grid Pattern -->
+    <pattern id="gridPattern" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+
+    <!-- Soft Glow Filter -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="roundedClip">
+      <rect x="1" y="1" width="1198" height="278" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .grid-fade { opacity: 0.9; }
+    .pulse-dot {
+      animation: pulse 2.2s ease-in-out infinite;
+      transform-origin: center;
+    }
+    .telemetry-line {
+      stroke-dasharray: 12 8;
+      animation: dashMove 18s linear infinite;
+    }
+    .telemetry-line-slow {
+      stroke-dasharray: 6 10;
+      animation: dashMoveReverse 24s linear infinite;
+    }
+    .scan-bar {
+      animation: scanSlide 7s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes dashMove {
+      from { stroke-dashoffset: 240; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes dashMoveReverse {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 240; }
+    }
+    @keyframes scanSlide {
+      0%, 100% { transform: translateX(0px); opacity: 0.25; }
+      50% { transform: translateX(460px); opacity: 0.7; }
+    }
+  </style>
+
+  <g clip-path="url(#roundedClip)">
+    <!-- Base & Glow Layers -->
+    <rect width="1200" height="280" fill="url(#bgGrad)"/>
+    <rect width="1200" height="280" fill="url(#gridPattern)" class="grid-fade"/>
+    <rect width="1200" height="280" fill="url(#amberGlow)"/>
+    <rect width="1200" height="280" fill="url(#coolGlow)"/>
+
+    <!-- Left Circuit / Edge Telemetry Accent -->
+    <g opacity="0.55">
+      <path d="M 0 92 H 105 L 138 125 H 215" stroke="#FFB800" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+      <path d="M 0 92 H 105 L 138 125 H 215" stroke="url(#goldGrad)" stroke-width="1.5" fill="none" class="telemetry-line"/>
+      <circle cx="215" cy="125" r="3.5" fill="#FFB800" filter="url(#softGlow)"/>
+
+      <path d="M 0 188 H 84 L 116 156 H 178" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" fill="none"/>
+      <path d="M 0 188 H 84 L 116 156 H 178" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2" fill="none" class="telemetry-line-slow"/>
+      <circle cx="178" cy="156" r="3" fill="#38BDF8"/>
+    </g>
+
+    <!-- Right Circuit / Cloud Telemetry Accent -->
+    <g opacity="0.55">
+      <path d="M 1200 92 H 1095 L 1062 125 H 985" stroke="#FFB800" stroke-opacity="0.35" stroke-width="1.5" fill="none"/>
+      <path d="M 1200 92 H 1095 L 1062 125 H 985" stroke="url(#goldGrad)" stroke-width="1.5" fill="none" class="telemetry-line-slow"/>
+      <circle cx="985" cy="125" r="3.5" fill="#FFB800" filter="url(#softGlow)"/>
+
+      <path d="M 1200 188 H 1116 L 1084 156 H 1022" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2" fill="none"/>
+      <path d="M 1200 188 H 1116 L 1084 156 H 1022" stroke="#38BDF8" stroke-opacity="0.65" stroke-width="1.2" fill="none" class="telemetry-line"/>
+      <circle cx="1022" cy="156" r="3" fill="#38BDF8"/>
+    </g>
+
+    <!-- HUD Corner Brackets -->
+    <g stroke="#FFB800" stroke-opacity="0.5" stroke-width="1.8" fill="none">
+      <path d="M 28 50 V 28 H 50"/>
+      <path d="M 1150 28 H 1172 V 50"/>
+      <path d="M 28 230 V 252 H 50"/>
+      <path d="M 1150 252 H 1172 V 230"/>
+    </g>
+
+    <!-- Top Status Bar -->
+    <g>
+      <rect x="415" y="34" width="370" height="28" rx="14" fill="#161B26" stroke="#FFB800" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="436" cy="48" r="4.5" fill="#22C55E" class="pulse-dot"/>
+      <text x="450" y="52.5" fill="#E5E7EB" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.0">
+        OPEN TO OPPORTUNITIES · BANGKOK, TH
+      </text>
+    </g>
+
+    <!-- Main Name Typography -->
+    <text x="600" y="122" text-anchor="middle" fill="#FFFFFF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="2.2">
+      KANAPHAT RUNGRAPEEPORNPONG
+    </text>
+
+    <!-- Gold Accent Divider with Moving Highlight -->
+    <rect x="330" y="140" width="540" height="2" rx="1" fill="#272D3D"/>
+    <rect x="330" y="140" width="80" height="2" rx="1" fill="url(#goldGrad)" class="scan-bar" filter="url(#softGlow)"/>
+
+    <!-- Role & Tagline -->
+    <text x="600" y="176" text-anchor="middle" fill="#FFB800" font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" font-weight="700" letter-spacing="2.8">
+      FULL-STACK DEVELOPER  ·  INDUSTRIAL SCADA  ·  AIoT
+    </text>
+
+    <text x="600" y="206" text-anchor="middle" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400" letter-spacing="0.4">
+      B.Eng. Computer Engineering, KMITL · Bridging Production Web Systems with Real-Time Hardware &amp; Edge Intelligence
+    </text>
+
+    <!-- Bottom Credential Micro-Pills -->
+    <g font-family="'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="275" y="228" width="206" height="26" rx="6" fill="#151923" stroke="#FFB800" stroke-opacity="0.3" stroke-width="1"/>
+      <text x="378" y="245" text-anchor="middle" fill="#FDE68A" letter-spacing="0.7">TESA 2026 · GOLD LEVEL</text>
+
+      <rect x="497" y="228" width="206" height="26" rx="6" fill="#151923" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1"/>
+      <text x="600" y="245" text-anchor="middle" fill="#BAE6FD" letter-spacing="0.7">SCG INTERN · 12 WEEKS</text>
+
+      <rect x="719" y="228" width="206" height="26" rx="6" fill="#151923" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+      <text x="822" y="245" text-anchor="middle" fill="#E5E7EB" letter-spacing="0.7">END-TO-END ARCHITECT</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="278" rx="18" stroke="#FFB800" stroke-opacity="0.28" stroke-width="1.5" fill="none"/>
+</svg>
